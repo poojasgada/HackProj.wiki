@@ -6,7 +6,7 @@ Welcome to the HackProj wiki!
  
 02/02/2015 - 02/08/2015
  - Dar to install git
- - Poo writes py code for BST
+ - Poo writes py code for BST - DONE
  - Dar writes py code for stack, queues
  - Poo/Dar research library for visualization for stuff on Py.
  
