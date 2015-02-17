@@ -4,4 +4,4 @@
 4. Make money as a hobby - seed fund your next startup
 5. Short term goal and have another long term goal
 6. Partnership exploration - see how it works, get to hone skills
-7. Once the ball gets rolling - maybe it helps
+7. Once the ball gets rolling - maybe it gets interesting
